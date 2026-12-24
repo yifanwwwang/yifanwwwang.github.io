@@ -52,7 +52,7 @@ ol + p { margin-top: 12px; }
 .intro { display: flex; justify-content: space-between; gap: 32px; }
 .intro > div { min-width: 0; }
 .role { font-size: 17px; font-weight: bold; }
-.photo { flex: none; width: 200px; height: auto; align-self: flex-start; margin-right: 60px; }
+.photo { flex: none; width: 240px; height: auto; align-self: flex-start; margin-right: 40px; }
 .links a { margin-right: 6px; }
 
 /* 动态、教育经历 */
@@ -77,7 +77,7 @@ footer { margin-top: 36px; color: #595959; font-size: 13px; text-align: right; }
   body { padding: 0; font-size: 16px; }
   main { padding: 24px 20px 40px; }
   .intro { flex-direction: column-reverse; gap: 20px; }
-  .photo { width: 140px; margin-right: 0; }
+  .photo { width: 200px; margin-right: 0; }
   .detail { padding-left: 14px; }
 }
 
