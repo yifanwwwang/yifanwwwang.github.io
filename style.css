@@ -61,6 +61,7 @@ ol + p { margin-top: 12px; }
 .detail { padding-left: 28px; }
 
 /* 论文 */
+.note { font-size: 14px; }
 .pubs { counter-reset: pub; padding-left: 0; list-style: none; }
 .pubs li { position: relative; margin-bottom: 14px; padding-left: 32px; counter-increment: pub; }
 .pubs li::before { content: counter(pub) "."; position: absolute; left: 0; width: 24px; text-align: right; }
