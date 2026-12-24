@@ -14,6 +14,7 @@
     <div>
       <h1>Yifan Wang <span lang="zh-CN">(王逸凡)</span></h1>
       <p class="role">Ph.D. Student</p>
+      <p class="focus">Reliable LLM Agents for Cybersecurity and Software Engineering</p>
       <p>
         School of Airspace Science and Engineering<br>
         Shandong University
@@ -36,12 +37,11 @@
   <section>
     <h2>Biography</h2>
     <p>I am a Ph.D. student at Shandong University, advised by <a href="https://faculty.sdu.edu.cn/xudongliang/zh_CN/index.htm">Assoc. Prof. Dongliang Xu</a> and <a href="http://yorkeyao.cc/">Prof. Yue Yao</a>. I am currently a joint Ph.D. student at Singapore Management University, supervised by <a href="http://www.mysmu.edu/faculty/davidlo/">Prof. David Lo</a> (ACM/IEEE/ASE Fellow) and sponsored by the China Scholarship Council (CSC).</p>
-    <p>I received my M.Eng. degree from Hebei University in 2025, supervised by <a href="https://cs.hbu.edu.cn/szdw/Profile?id=10">Prof. Ruizhong Du</a> and <a href="https://cs.hbu.edu.cn/szdw/Profile?id=27">Dr. Mingyue Li</a>, and my B.Eng. degree in Computer Science and Technology from Shandong University in 2021.</p>
     <p>My research aims to make LLM agents more reliable in cybersecurity tasks. My research interests include:</p>
     <ol>
-      <li><strong>LLM Reasoning for Cybersecurity</strong>, especially <strong>security log analysis and vulnerability reasoning</strong>.</li>
-      <li><strong>AI for Software Engineering</strong>, especially <strong>LLM agents for vulnerability repair</strong>.</li>
-      <li><strong>Reliable LLM Agents</strong>, especially <strong>evidence-grounded reasoning, decision-making, and learning from experience</strong>.</li>
+      <li><strong>LLM Reasoning for Cybersecurity</strong>, especially security log analysis and vulnerability reasoning.</li>
+      <li><strong>AI for Software Engineering</strong>, especially LLM agents for vulnerability repair.</li>
+      <li><strong>Reliable LLM Agents</strong>, especially evidence-grounded reasoning, decision-making, and learning from experience.</li>
     </ol>
     <p>Before my Ph.D., I worked on privacy-preserving image retrieval.</p>
   </section>
@@ -50,10 +50,49 @@
     <h2>News</h2>
     <!-- 加动态：在最上面复制一个 <li> -->
     <ul>
-      <li><span class="when">[Dec. 2026]</span> Our paper on SecLog-Bench was accepted by IEEE TDSC!</li>
+      <li><span class="when">[Dec. 2026]</span> Our paper on <a href="https://arxiv.org/abs/2610.31000">SecLog-Bench</a> was accepted by IEEE TDSC!</li>
       <li><span class="when">[Dec. 2026]</span> I started my joint Ph.D. study at Singapore Management University.</li>
-      <li><span class="when">[Mar. 2026]</span> Our paper on LPPUBR was published in IEEE Transactions on Computers.</li>
+      <li><span class="when">[Mar. 2026]</span> Our paper on <a href="https://doi.org/10.1109/TC.2025.3645855">LPPUBR</a> was published in IEEE Transactions on Computers.</li>
     </ul>
+  </section>
+
+  <section>
+    <h2>Selected Publications</h2>
+    <p class="note"># indicates corresponding author.</p>
+    <!-- 加论文：复制一个 <li>，编号自动生成；通讯作者名字后加 # -->
+    <ol class="pubs">
+      <li>
+        <div class="pub-title"><span class="venue">[TDSC'26]</span> <a href="https://arxiv.org/abs/2610.31000">SecLog-Bench: A Scalable Benchmark for Cybersecurity Log Reasoning with Scaffolded Evidence</a> <span class="rank">CCF-A</span></div>
+        <div><b class="me">Yifan Wang</b>, Dongliang Xu#, Xiaoyong Li, Jing Li, Peter S. Pan, Yue Yao</div>
+        <div class="where">IEEE Transactions on Dependable and Secure Computing, 2026 (Accepted)</div>
+        <div class="summary">A benchmark covering 29 attack scenarios with multi-source logs and step-by-step evidence chains. Our evaluation of eight LLMs shows that even correct predictions may come with flawed reasoning.</div>
+        <div class="links"><a href="https://arxiv.org/abs/2610.31000">[arXiv]</a> <a href="https://github.com/SecLog-Open/SecLog">[Code &amp; Data]</a></div>
+      </li>
+      <li>
+        <div class="pub-title"><span class="venue">[TC'26]</span> <a href="https://doi.org/10.1109/TC.2025.3645855">LPPUBR: Lightweight Privacy-Preserving Unsupervised Medical Image Bitmap Retrieval in IoT</a> <span class="rank">CCF-A</span></div>
+        <div><b class="me">Yifan Wang</b>, Ruizhong Du#, Mingyue Li#, Dongliang Xu, Chunfu Jia, Can Mei</div>
+        <div class="where">IEEE Transactions on Computers, vol. 75, no. 3, pp. 1082–1096, 2026</div>
+        <div class="links"><a href="https://doi.org/10.1109/TC.2025.3645855">[DOI]</a></div>
+      </li>
+      <li>
+        <div class="pub-title"><span class="venue">[ICIC'24]</span> <a href="https://doi.org/10.1007/978-981-97-5603-2_33">Privacy-Preserving Retrieval Scheme over Medical Images Based on Vision Transformer</a> <span class="rank">CCF-C</span></div>
+        <div>Ruizhong Du, <b class="me">Yifan Wang</b>#, Mingyue Li, Tao Shang</div>
+        <div class="where">International Conference on Intelligent Computing, LNCS 14869, pp. 403–415, 2024</div>
+        <div class="links"><a href="https://doi.org/10.1007/978-981-97-5603-2_33">[DOI]</a></div>
+      </li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Preprints</h2>
+    <ol class="pubs">
+      <li>
+        <div class="pub-title"><span class="venue">[arXiv'26]</span> <a href="https://arxiv.org/abs/2610.23186">Code Skill Server: A Large-Scale Search Engine for Code Generation Skills</a></div>
+        <div>Xiaoyong Li, Haolong Li, Dongliang Xu, Haoyu Li, <b class="me">Yifan Wang</b>, Jingyuan Shi, Yanghua Wang, Yanbin Sun, Shidong Pan, Yue Yao</div>
+        <div class="where">arXiv:2610.23186, 2026</div>
+        <div class="links"><a href="https://arxiv.org/abs/2610.23186">[arXiv]</a></div>
+      </li>
+    </ol>
   </section>
 
   <section>
@@ -67,7 +106,7 @@
       <li>
         <span class="date">2026.12 – 2027.11</span>
         <strong>Singapore Management University</strong> | School of Computing and Information Systems (SCIS)
-        <div class="detail">Joint Ph.D. Student (visiting), sponsored by CSC<br>Advisor: <a href="http://www.mysmu.edu/faculty/davidlo/">Prof. David Lo</a> (ACM/IEEE/ASE Fellow)</div>
+        <div class="detail">Joint Ph.D. Student (visiting), sponsored by CSC<br>Advisor: <a href="http://www.mysmu.edu/faculty/davidlo/">Prof. David Lo</a></div>
       </li>
       <li>
         <span class="date">2022 – 2025</span>
@@ -80,44 +119,6 @@
         <div class="detail">B.Eng. in Computer Science and Technology</div>
       </li>
     </ul>
-  </section>
-
-  <section>
-    <h2>Selected Publications</h2>
-    <p class="note"># indicates corresponding author.</p>
-    <!-- 加论文：复制一个 <li>，编号自动生成；通讯作者名字后加 # -->
-    <ol class="pubs">
-      <li>
-        <div class="pub-title"><span class="venue">[TDSC'26]</span> SecLog-Bench: A Scalable Benchmark for Cybersecurity Log Reasoning with Scaffolded Evidence <span class="rank">CCF-A</span></div>
-        <div><b class="me">Yifan Wang</b>, Dongliang Xu#, Xiaoyong Li, Jing Li, Peter S. Pan, Yue Yao</div>
-        <div class="where">IEEE Transactions on Dependable and Secure Computing, 2026 (Accepted)</div>
-        <div class="links"><a href="https://arxiv.org/abs/2610.31000">[arXiv]</a> <a href="https://github.com/SecLog-Open/SecLog">[Code &amp; Data]</a></div>
-      </li>
-      <li>
-        <div class="pub-title"><span class="venue">[TC'26]</span> LPPUBR: Lightweight Privacy-Preserving Unsupervised Medical Image Bitmap Retrieval in IoT <span class="rank">CCF-A</span></div>
-        <div><b class="me">Yifan Wang</b>, Ruizhong Du#, Mingyue Li#, Dongliang Xu, Chunfu Jia, Can Mei</div>
-        <div class="where">IEEE Transactions on Computers, vol. 75, no. 3, pp. 1082–1096, 2026</div>
-        <div class="links"><a href="https://doi.org/10.1109/TC.2025.3645855">[DOI]</a></div>
-      </li>
-      <li>
-        <div class="pub-title"><span class="venue">[ICIC'24]</span> Privacy-Preserving Retrieval Scheme over Medical Images Based on Vision Transformer <span class="rank">CCF-C</span></div>
-        <div>Ruizhong Du, <b class="me">Yifan Wang</b>#, Mingyue Li, Tao Shang</div>
-        <div class="where">International Conference on Intelligent Computing, LNCS 14869, pp. 403–415, 2024</div>
-        <div class="links"><a href="https://doi.org/10.1007/978-981-97-5603-2_33">[DOI]</a></div>
-      </li>
-    </ol>
-  </section>
-
-  <section>
-    <h2>Preprints</h2>
-    <ol class="pubs">
-      <li>
-        <div class="pub-title"><span class="venue">[arXiv'26]</span> Code Skill Server: A Large-Scale Search Engine for Code Generation Skills</div>
-        <div>Xiaoyong Li, Haolong Li, Dongliang Xu, Haoyu Li, <b class="me">Yifan Wang</b>, Jingyuan Shi, Yanghua Wang, Yanbin Sun, Shidong Pan, Yue Yao</div>
-        <div class="where">arXiv:2610.23186, 2026</div>
-        <div class="links"><a href="https://arxiv.org/abs/2610.23186">[arXiv]</a></div>
-      </li>
-    </ol>
   </section>
 
   <section>

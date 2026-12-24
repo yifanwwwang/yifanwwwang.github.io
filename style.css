@@ -18,11 +18,11 @@ body {
   margin: 0;
   padding: 30px 16px;
   color: #000;
-  font: 15px/1.5 Georgia, "Noto Serif SC", "Source Han Serif SC", "Songti SC", SimSun, serif;
+  font: 16px/1.5 Georgia, "Noto Serif SC", "Source Han Serif SC", "Songti SC", SimSun, serif;
 }
 
 main {
-  max-width: 1100px;
+  max-width: 1000px;
   margin: 0 auto;
   padding: 36px 56px 48px;
   background: #fff;
@@ -52,6 +52,7 @@ ol + p { margin-top: 12px; }
 .intro { display: flex; justify-content: space-between; gap: 32px; }
 .intro > div { min-width: 0; }
 .role { font-size: 17px; font-weight: bold; }
+.focus { font-style: italic; }
 .photo { flex: none; width: 240px; height: auto; align-self: flex-start; margin-right: 40px; }
 .links a { margin-right: 6px; }
 
@@ -66,15 +67,17 @@ ol + p { margin-top: 12px; }
 .pubs li { position: relative; margin-bottom: 14px; padding-left: 32px; counter-increment: pub; }
 .pubs li::before { content: counter(pub) "."; position: absolute; left: 0; width: 24px; text-align: right; }
 .pub-title { font-weight: bold; }
+.pub-title a { color: inherit; }
 .venue { color: var(--link); }
 .rank { margin-left: 4px; color: var(--rank); font-size: 13px; white-space: nowrap; }
 .me { text-decoration: underline; }
 .where { font-style: italic; }
+.summary { margin: 2px 0; color: #444; }
 
 footer { margin-top: 36px; color: #595959; font-size: 13px; text-align: right; }
 
 @media (max-width: 640px) {
-  body { padding: 0; font-size: 16px; }
+  body { padding: 0; }
   main { padding: 24px 20px 40px; }
   .intro { flex-direction: column-reverse; gap: 20px; }
   .photo { width: 200px; margin-right: 0; }
