@@ -22,6 +22,7 @@ body {
 }
 
 main {
+  min-width: 768px; /* 不做手机适配：手机上也用电脑版面，配合 index.html 里的 viewport */
   max-width: 1000px;
   margin: 0 auto;
   padding: 36px 56px 48px;
@@ -76,29 +77,10 @@ ol + p { margin-top: 12px; }
 
 footer { margin-top: 36px; color: #595959; font-size: 13px; text-align: right; }
 
-/* 手机：和电脑版一样左文右照，只是字号、间距缩小 */
-@media (max-width: 640px) {
-  body { padding: 0; font-size: 13px; line-height: 1.45; }
-  main { padding: 20px 16px 32px; }
-  h1 { margin-bottom: 10px; font-size: 19px; }
-  h2 { margin: 20px 0 8px; font-size: 16px; }
-  p { margin-bottom: 8px; }
-  ul, ol { padding-left: 22px; }
-  li { margin-bottom: 6px; }
-  .intro { gap: 10px; font-size: 12px; }
-  .role { font-size: 14px; }
-  .photo { width: 108px; margin-right: 0; }
-  .detail { padding-left: 14px; }
-  .note, .rank, footer { font-size: 12px; }
-  .pubs { padding-left: 0; }
-  .pubs li { margin-bottom: 10px; padding-left: 22px; }
-  .pubs li::before { width: 16px; }
-}
-
 @media print {
   html { background: #fff; }
   body { padding: 0; font-size: 11pt; }
-  main { max-width: none; padding: 0; }
+  main { min-width: 0; max-width: none; padding: 0; }
   li { break-inside: avoid; }
   h2 { break-after: avoid; }
 }
